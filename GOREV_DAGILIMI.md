@@ -6,22 +6,22 @@ Proje 8 işe bölündü, sunumu bütün ekip birlikte hazırlar. **Bu dağılım
 
 | Kişi | İşler | Sunumda anlatacağı bölüm |
 |---|---|---|
-| Kişi A | [1. Veri seti ve keşifsel analiz](https://github.com/SametAnaz/Matlab-/issues/1) | Problem ve veri seti |
-| Kişi B | [2. Ön işleme](https://github.com/SametAnaz/Matlab-/issues/2), [7. Rapor ve kod birleştirme](https://github.com/SametAnaz/Matlab-/issues/7) | Veri temizliği, sonuçların yorumu ve kapanış |
-| Kişi C | [3. Özellik çıkarma ve seçme](https://github.com/SametAnaz/Matlab-/issues/3), [5. Model grubu 2: gelişmiş modeller](https://github.com/SametAnaz/Matlab-/issues/5) | Özellikler ve gelişmiş modeller |
-| Kişi D | [4. Model grubu 1: temel modeller](https://github.com/SametAnaz/Matlab-/issues/4), [6. Performans analizi](https://github.com/SametAnaz/Matlab-/issues/6) | Temel modeller ve model karşılaştırması |
+| Mustafa | [1. Veri seti ve keşifsel analiz](https://github.com/SametAnaz/Matlab-/issues/1) | Problem ve veri seti |
+| Emirhan | [2. Ön işleme](https://github.com/SametAnaz/Matlab-/issues/2), [7. Rapor ve kod birleştirme](https://github.com/SametAnaz/Matlab-/issues/7) | Veri temizliği, sonuçların yorumu ve kapanış |
+| Görkem | [3. Özellik çıkarma ve seçme](https://github.com/SametAnaz/Matlab-/issues/3), [5. Model grubu 2: gelişmiş modeller](https://github.com/SametAnaz/Matlab-/issues/5) | Özellikler ve gelişmiş modeller |
+| Samet | [4. Model grubu 1: temel modeller](https://github.com/SametAnaz/Matlab-/issues/4), [6. Performans analizi](https://github.com/SametAnaz/Matlab-/issues/6) | Temel modeller ve model karşılaştırması |
 | Dördü birlikte | [8. Sunum ve GUI (bonus)](https://github.com/SametAnaz/Matlab-/issues/8) | Slaytlar ve prova ortak, GUI isteğe bağlı bonus |
 
 Sunum toplam 30 dakika, süreler provada paylaşılır.
 
 ### Her işin projedeki yeri
 
-- **Kişi A:** Veri setini tanıtıp grafikleri hazırlayacak. Diğer bütün parçalar bu ilk adımın üzerine kuruluyor.
-- **Kişi B:** Veriyi temizleyip sonunda raporu ve kodları birleştirecek. Projenin başı ile sonu bu iki adımla birbirine bağlanıyor.
-- **Kişi C:** Özellikleri çıkarıp gelişmiş modelleri kuracak. Modellerin öğreneceği bilgi bu adımda ortaya çıkıyor.
-- **Kişi D:** Temel modelleri kurup bütün modelleri karşılaştıracak. Projenin sorularına cevap bu karşılaştırmadan geliyor.
+- **Mustafa:** Veri setini tanıtıp grafikleri hazırlayacak. Diğer bütün parçalar bu ilk adımın üzerine kuruluyor.
+- **Emirhan:** Veriyi temizleyip sonunda raporu ve kodları birleştirecek. Projenin başı ile sonu bu iki adımla birbirine bağlanıyor.
+- **Görkem:** Özellikleri çıkarıp gelişmiş modelleri kuracak. Modellerin öğreneceği bilgi bu adımda ortaya çıkıyor.
+- **Samet:** Temel modelleri kurup bütün modelleri karşılaştıracak. Projenin sorularına cevap bu karşılaştırmadan geliyor.
 
-Herkes kendi işinin rapor bölümünü kendisi yazar, Kişi B bölümleri birleştirir.
+Herkes kendi işinin rapor bölümünü kendisi yazar, Emirhan bölümleri birleştirir.
 
 ## Teslimler ve bağımlılıklar
 

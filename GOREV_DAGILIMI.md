@@ -14,6 +14,13 @@ Proje 8 işe bölündü, sunumu bütün ekip birlikte hazırlar. **Bu dağılım
 
 Sunum toplam 30 dakika, süreler provada paylaşılır.
 
+### Her işin projedeki yeri
+
+- **Kişi A:** Veri setini tanıtıp grafikleri hazırlayacak. Diğer bütün parçalar bu ilk adımın üzerine kuruluyor.
+- **Kişi B:** Veriyi temizleyip sonunda raporu ve kodları birleştirecek. Projenin başı ile sonu bu iki adımla birbirine bağlanıyor.
+- **Kişi C:** Özellikleri çıkarıp gelişmiş modelleri kuracak. Modellerin öğreneceği bilgi bu adımda ortaya çıkıyor.
+- **Kişi D:** Temel modelleri kurup bütün modelleri karşılaştıracak. Projenin sorularına cevap bu karşılaştırmadan geliyor.
+
 Herkes kendi işinin rapor bölümünü kendisi yazar, Kişi B bölümleri birleştirir.
 
 ## Teslimler ve bağımlılıklar

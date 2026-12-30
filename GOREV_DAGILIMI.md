@@ -1,15 +1,18 @@
 # Görev Dağılımı
 
-Proje 8 işe bölündü, kişi başı 2 iş düşüyor. **Bu dağılım bir öneridir**, ekip konuşunca kesinleşecek. Kesinleşene kadar issue'lar kimseye atanmadı.
+Proje 8 işe bölündü, sunumu bütün ekip birlikte hazırlar. **Bu dağılım bir öneridir**, ekip konuşunca kesinleşecek. Kesinleşene kadar issue'lar kimseye atanmadı.
 
 ## Kim ne yapacak?
 
 | Kişi | İşler | Sunumda anlatacağı bölüm |
 |---|---|---|
-| Kişi A | [1. Veri seti ve keşifsel analiz](https://github.com/SametAnaz/Matlab-/issues/1), [6. Performans analizi](https://github.com/SametAnaz/Matlab-/issues/6) | Problem ve veri seti (6 dk), model karşılaştırması (6 dk) |
-| Kişi B | [2. Ön işleme](https://github.com/SametAnaz/Matlab-/issues/2), [7. Rapor ve kod birleştirme](https://github.com/SametAnaz/Matlab-/issues/7) | Veri temizliği (5 dk), sonuçların yorumu ve kapanış (3 dk) |
-| Kişi C | [3. Özellik çıkarma ve seçme](https://github.com/SametAnaz/Matlab-/issues/3), [4. Model grubu 1: temel modeller](https://github.com/SametAnaz/Matlab-/issues/4) | Özellikler ve temel modeller (5 dk) |
-| Kişi D | [5. Model grubu 2: gelişmiş modeller](https://github.com/SametAnaz/Matlab-/issues/5), [8. Sunum ve GUI (bonus)](https://github.com/SametAnaz/Matlab-/issues/8) | Gelişmiş modeller ve fiyat tahmini gösterimi (5 dk) |
+| Kişi A | [1. Veri seti ve keşifsel analiz](https://github.com/SametAnaz/Matlab-/issues/1) | Problem ve veri seti |
+| Kişi B | [2. Ön işleme](https://github.com/SametAnaz/Matlab-/issues/2), [7. Rapor ve kod birleştirme](https://github.com/SametAnaz/Matlab-/issues/7) | Veri temizliği, sonuçların yorumu ve kapanış |
+| Kişi C | [3. Özellik çıkarma ve seçme](https://github.com/SametAnaz/Matlab-/issues/3), [5. Model grubu 2: gelişmiş modeller](https://github.com/SametAnaz/Matlab-/issues/5) | Özellikler ve gelişmiş modeller |
+| Kişi D | [4. Model grubu 1: temel modeller](https://github.com/SametAnaz/Matlab-/issues/4), [6. Performans analizi](https://github.com/SametAnaz/Matlab-/issues/6) | Temel modeller ve model karşılaştırması |
+| Dördü birlikte | [8. Sunum ve GUI (bonus)](https://github.com/SametAnaz/Matlab-/issues/8) | Slaytlar ve prova ortak, GUI isteğe bağlı bonus |
+
+Sunum toplam 30 dakika, süreler provada paylaşılır.
 
 Herkes kendi işinin rapor bölümünü kendisi yazar, Kişi B bölümleri birleştirir.
 
